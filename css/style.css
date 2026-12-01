@@ -1,0 +1,381 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: white;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+h1, h2, h3, p {
+    margin: 10px;
+}
+h1{
+    front-size:3.25rem;
+}
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+li {
+    margin-bottom: 10px;
+}
+.pequeno {
+    font-size: 12px;
+}
+.centro {
+    text-align: center;
+}
+header {
+    background-color: white;
+    padding: 10px;
+}
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    width: 130px;
+}
+.botao-cadastro {
+    background-color: #5a9a47;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.link-menu {
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 25px;
+    margin: 5px 10px;
+    border-radius: 8px;
+}
+.ativo {
+    background-color: #5a9a47;
+    color: white;
+}
+.banner {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #e6e6ea;
+    padding: 20px;
+}
+.banner-texto {
+    width: 45%;
+}
+.foto-banner {
+    width: 45%;
+    border-radius: 20px;
+    height: 60vh;
+    img{
+        width: 100%;
+    }
+
+}
+.foto-atleta {
+    width: 250px;
+}
+.foto-laranja {
+    width: 350px;
+}
+.secao {
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+.titulo-secao {
+    text-align: center;
+    color: #2f6b3a;
+}
+.mudancas {
+    background-color: #eef2e6;
+    text-align: center;
+    padding: 30px;
+}
+.cartoes {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.cartao {
+    width: 40%;
+    background-color: #f2f2f2;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 15px;
+}
+.foto-cartao {
+    width: 100%;
+    border-radius: 15px;
+}
+.foto-peixe{
+    width: 100%;
+    border-radius: 10px;
+}
+.cartao-cinza {
+    width: 40%;
+    background-color: #f2f2f2;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 15px;
+}
+.curiosidade {
+    width: 80%;
+    margin: 0 auto;
+}
+.item-nutriente {
+    display: flex;
+    align-items: center;
+}
+.foto-icone {
+    width: 80px;
+    border-radius: 10px;
+}
+.cartao-horizontal {
+    display: flex;
+    align-items: center;
+    width: 40%;
+    background-color: #f2f2f2;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 15px;
+}
+.foto-lado {
+    width: 120px;
+    border-radius: 15px;
+}
+.coluna {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.cartao-largo {
+    width: 70%;
+}
+
+.mini-cartao {
+    width: 20%;
+    background-color: #f2f2f2;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 10px;
+    text-align: center;
+}
+.foto-mini {
+    width: 100%;
+    border-radius: 10px;
+}
+.emoji {
+    font-size: 50px;
+}
+
+.faixa-verde {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: white;
+    color: black;
+    p{
+        text-align: center;
+    }
+    #texto{
+        text-align: center;
+    }
+}
+
+.faixa-texto {
+    width: 40%;
+    padding: 30px;
+}
+
+.foto-faixa {
+    width: 50%;
+}
+
+.dicas {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #dcdce0;
+    padding: 30px;
+}
+
+.dicas-texto {
+    width: 50%;
+}
+.foto-dicas {
+    width: 40%;
+    border-radius: 20px;
+}
+.caixa-clara {
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+}
+.formulario {
+    width: 80%;
+    max-width: 450px;
+    background-color: #f2f2f2;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px auto;
+}
+.campo {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+}
+.caixa-marcar {
+    display: flex;
+    align-items: center;
+}
+.botao-verde {
+    width: 90%;
+    background-color: #2f6b3a;
+    color: white;
+    padding: 12px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+.resultado {
+    width: 80%;
+    max-width: 450px;
+    background-color: #f4f4f4;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 0 auto;
+    text-align: center;
+}
+.foto-imc {
+    width: 200px;
+    border-radius: 10px;
+}
+.cadastro {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    background-color: #f8f9f4;
+    padding: 20px;
+}
+.cadastro-lateral {
+    width: 350px;
+    background-color: #123a1e;
+    color: white;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 15px;
+}
+.foto-cadastro {
+    width: 100%;
+    border-radius: 15px;
+}
+footer {
+    background-color: #123a1e;
+    color: white;
+    padding: 20px;
+}
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.rodape-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 350px;
+}
+.link-rodape {
+    color: white;
+    text-decoration: none;
+    margin: 8px 12px;
+}
+.redes {
+    display: flex;
+}
+.rede {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    color: #123a1e;
+    border-radius: 20px;
+    margin: 5px;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.copyright {
+    text-align: center;
+    margin-top: 20px;
+}
+@media (max-width: 900px) {
+    .mini-cartao {
+        width: 40%;
+    }
+
+    .faixa-texto, .dicas-texto {
+        width: 100%;
+    }
+
+    .foto-faixa, .foto-dicas {
+        width: 90%;
+    }
+}
+@media (max-width: 600px) {
+    .topo {
+        flex-direction: column;
+    }
+    .botao-cadastro {
+        margin-top: 10px;
+    }
+    .link-menu {
+        padding: 8px 15px;
+        margin: 3px;
+        font-size: 16px;
+    }
+    .banner {
+        flex-direction: column;
+    }
+    .banner-texto, .foto-banner {
+        width: 100%;
+        height: 40%;
+        flex-direction: column;
+    }
+    .cartao, .cartao-cinza, .cartao-horizontal, .mini-cartao, .cartao-largo {
+        width: 80%;
+    }
+    .cartao-horizontal {
+        flex-direction: column;
+    }
+    .foto-lado {
+        width: 100%;
+    }
+    .curiosidade {
+        width: 90%;
+    }
+    .cadastro-lateral {
+        width: 80%;
+    }
+    .rodape-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+}

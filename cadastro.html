@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro | Nutrição + Esporte</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="topo">
+        <a href="index.html"><img class="logo" src="imagens/logo.jpg" alt="Logotipo Nutrição + Esporte"></a>
+        <a class="botao-cadastro" href="cadastro.html">Cadastre-se</a>
+    </div>
+    <nav>
+        <a class="link-menu" href="index.html">Início</a>
+        <a class="link-menu" href="alimentacao.html">Alimentação</a>
+        <a class="link-menu" href="nutricao.html">Nutrição</a>
+        <a class="link-menu" href="quimica.html">Química</a>
+        <a class="link-menu" href="calculadora.html">Calculadora</a>
+    </nav>
+</header>
+
+<main>
+    <section class="cadastro">
+        <div class="cadastro-lateral">
+            <p class="pequeno">NUTRIÇÃO • SAÚDE • MOVIMENTO</p>
+            <h2>Uma vida mais saudável começa com você.</h2>
+            <p>Faça parte da Nutrição Esporte e descubra novas formas de cuidar do seu bem-estar.</p>
+            <img class="foto-cadastro" src="imagens/cadastro.jpg" alt="Frutas variadas">
+            <h3>Mais saúde, mais performance.</h3>
+            <p class="pequeno">Pequenas escolhas. Grandes mudanças.</p>
+        </div>
+
+        <form class="formulario" onsubmit="return false;">
+            <a href="index.html">← Voltar ao início</a>
+            <h2>Crie sua conta</h2>
+            <p>Seu próximo passo para uma rotina com mais equilíbrio.</p>
+
+            <label for="nome">Nome completo</label>
+            <input class="campo" type="text" id="nome" placeholder="Como você se chama?">
+
+            <label for="email">E-mail</label>
+            <input class="campo" type="email" id="email" placeholder="seuemail@exemplo.com">
+
+            <label for="senha">Senha</label>
+            <input class="campo" type="password" id="senha" placeholder="Crie uma senha">
+
+            <label for="confirmar">Confirmar senha</label>
+            <input class="campo" type="password" id="confirmar" placeholder="Digite sua senha novamente">
+
+            <div class="caixa-marcar">
+                <input type="checkbox" id="concordo">
+                <label for="concordo">Concordo com o uso dos meus dados para criar minha conta.</label>
+            </div>
+
+            <button type="button" class="botao-verde" onclick="criarConta()">Criar minha conta →</button>
+            <p class="pequeno">Seus dados são usados apenas para o seu cadastro.</p>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <div class="rodape-conteudo">
+        <div class="rodape-marca">
+            <h2>NUTRIÇÃO + ESPORTE</h2>
+            <p>Mais saúde, mais performance.</p>
+        </div>
+        <div class="rodape-links">
+            <a class="link-rodape" href="index.html">Início</a>
+            <a class="link-rodape" href="alimentacao.html">Alimentação</a>
+            <a class="link-rodape" href="nutricao.html">Nutrição Esportiva</a>
+            <a class="link-rodape" href="quimica.html">Química dos Alimentos</a>
+            <a class="link-rodape" href="calculadora.html">Calculadora</a>
+        </div>
+        <div class="redes">
+            <a class="rede" href="#">IG</a>
+            <a class="rede" href="#">YT</a>
+            <a class="rede" href="#">FB</a>
+        </div>
+    </div>
+    <p class="copyright">© 2025 Nutrição Esporte. Todos os direitos reservados.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

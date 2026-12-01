@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora | Nutrição + Esporte</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="topo">
+        <a href="index.html"><img class="logo" src="imagens/logo.jpg" alt="Logotipo Nutrição + Esporte"></a>
+        <a class="botao-cadastro" href="cadastro.html">Cadastre-se</a>
+    </div>
+    <nav>
+        <a class="link-menu" href="index.html">Início</a>
+        <a class="link-menu" href="alimentacao.html">Alimentação</a>
+        <a class="link-menu" href="nutricao.html">Nutrição</a>
+        <a class="link-menu" href="quimica.html">Química</a>
+        <a class="link-menu ativo" href="calculadora.html">Calculadora</a>
+    </nav>
+</header>
+
+<main>
+    <section class="banner banner-cinza">
+        <div class="banner-texto">
+            <h1>Calculadora</h1>
+        </div>
+        <img class="foto-banner" src="imagens/fita.jpg" alt="Fita métrica">
+    </section>
+
+    <section class="secao">
+        <form class="formulario" onsubmit="return false;">
+            <h2>Informe seus dados</h2>
+            <label for="peso">Peso (kg)</label>
+            <input class="campo" type="number" id="peso" placeholder="Ex.: 65">
+
+            <label for="idade">Idade (anos)</label>
+            <input class="campo" type="number" id="idade" placeholder="Ex.: 17">
+
+            <label for="altura">Altura (cm)</label>
+            <input class="campo" type="number" id="altura" placeholder="Ex.: 170">
+
+            <label for="atividade">Nível de atividade física</label>
+            <select class="campo" id="atividade">
+                <option value="Sedentário">Sedentário</option>
+                <option value="Leve">Leve</option>
+                <option value="Moderado">Moderado</option>
+                <option value="Intenso">Intenso</option>
+            </select>
+
+            <button type="button" class="botao-verde" onclick="calcularIMC()">Calcular</button>
+        </form>
+    </section>
+
+    <section class="secao">
+        <div class="resultado">
+            <h2>Resultado</h2>
+            <img class="foto-imc" src="imagens/imc.jpg" alt="Índice de Massa Corporal">
+            <h3>IMC</h3>
+            <p id="resultado-imc">---</p>
+            <p id="resultado-info"></p>
+            <p class="pequeno">O IMC é apenas um indicador. Sua interpretação depende da idade e de avaliação de um profissional de saúde.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="rodape-conteudo">
+        <div class="rodape-marca">
+            <h2>NUTRIÇÃO + ESPORTE</h2>
+            <p>Mais saúde, mais performance.</p>
+        </div>
+        <div class="rodape-links">
+            <a class="link-rodape" href="index.html">Início</a>
+            <a class="link-rodape" href="alimentacao.html">Alimentação</a>
+            <a class="link-rodape" href="nutricao.html">Nutrição Esportiva</a>
+            <a class="link-rodape" href="quimica.html">Química dos Alimentos</a>
+            <a class="link-rodape" href="calculadora.html">Calculadora</a>
+        </div>
+        <div class="redes">
+            <a class="rede" href="#">IG</a>
+            <a class="rede" href="#">YT</a>
+            <a class="rede" href="#">FB</a>
+        </div>
+    </div>
+    <p class="copyright">© 2025 Nutrição Esporte. Todos os direitos reservados.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
